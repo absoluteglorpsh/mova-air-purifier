@@ -1,0 +1,15 @@
+{
+  "domain": "mova_air_purifier",
+  "name": "MOVA Air Purifier",
+  "codeowners": ["@absoluteglorpsh"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/absoluteglorpsh/mova-air-purifier",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/absoluteglorpsh/mova-air-purifier/issues",
+  "requirements": [
+    "cryptography>=41.0.0",
+    "certifi>=2023.7.22"
+  ],
+  "version": "0.1.0"
+}

@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to MOVAhome",
+        "description": "Enter your MOVAhome account credentials and region. If you signed up with Apple/Google SSO, set a standalone password in the MOVAhome app first.",
+        "data": {
+          "username": "Email or phone number",
+          "password": "Password",
+          "country": "Region"
+        }
+      },
+      "select_device": {
+        "title": "Select MOVA Air Purifier",
+        "description": "Multiple MOVA air purifiers were found on your account.",
+        "data": {
+          "did": "Air purifier"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid MOVAhome credentials.",
+      "cannot_connect": "Unable to reach MOVAhome cloud servers.",
+      "no_devices": "No MOVA air purifiers were found on this account/region.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This MOVA air purifier is already configured."
+    }
+  },
+  "entity": {
+    "switch": {
+      "display": {
+        "name": "Display"
+      }
+    },
+    "sensor": {
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "filter_life": {
+        "name": "Filter life"
+      },
+      "air_quality": {
+        "name": "Air quality"
+      }
+    }
+  }
+}

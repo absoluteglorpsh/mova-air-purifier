@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+discovery_report*.json
+.venv/
+venv/
