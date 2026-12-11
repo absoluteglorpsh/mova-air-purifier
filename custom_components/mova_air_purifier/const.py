@@ -49,9 +49,6 @@ MODE_TO_PRESET = {
 
 PRESET_TO_MODE = {v: k for k, v in MODE_TO_PRESET.items()}
 
-# Ordered manual speeds for FanEntity percentage (3 steps: 33%, 66%, 100%)
-ORDERED_SPEEDS = [MODE_LOW, MODE_MEDIUM, MODE_HIGH]
-
 AQI_LEVEL_MAP = {
     1: "Good",
     2: "Moderate",

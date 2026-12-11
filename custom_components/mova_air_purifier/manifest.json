@@ -11,5 +11,5 @@
     "cryptography>=41.0.0",
     "certifi>=2023.7.22"
   ],
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
